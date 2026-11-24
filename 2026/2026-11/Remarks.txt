@@ -6,3 +6,5 @@
   Online EDI Generator ver 1.5, http://ok2kjt.net/edi
 [432 MHz] YL3AUL:
   Online EDI Generator ver 1.5, http://ok2kjt.net/edi
+[1296 MHz] YL3ES:
+  1296 Novembris 
