@@ -8842,13 +8842,14 @@
                   "Link": "144.2026.11.YL2AJ"
                 },
                 {
-                  "Score": 0
+                  "Score": 39263,
+                  "Link": "144.2026.12.YL2AJ"
                 },
                 {
-                  "Score": 273171
+                  "Score": 312434
                 },
                 {
-                  "Score": 273171
+                  "Score": 312434
                 }
               ]
             },
@@ -8897,13 +8898,14 @@
                   "Link": "144.2026.11.YL2QG"
                 },
                 {
-                  "Score": 0
+                  "Score": 19364,
+                  "Link": "144.2026.12.YL2QG"
                 },
                 {
-                  "Score": 192570
+                  "Score": 211934
                 },
                 {
-                  "Score": 192570
+                  "Score": 211934
                 }
               ]
             },
@@ -8954,13 +8956,14 @@
                   "Link": "144.2026.11.YL3ES"
                 },
                 {
-                  "Score": 0
+                  "Score": 22793,
+                  "Link": "144.2026.12.YL3ES"
                 },
                 {
-                  "Score": 171106
+                  "Score": 189697
                 },
                 {
-                  "Score": 174177
+                  "Score": 196970
                 }
               ]
             },
@@ -9171,13 +9174,14 @@
                   "Link": "144.2026.11.YL3NT"
                 },
                 {
-                  "Score": 0
+                  "Score": 5910,
+                  "Link": "144.2026.12.YL3NT"
                 },
                 {
-                  "Score": 38836
+                  "Score": 42537
                 },
                 {
-                  "Score": 38836
+                  "Score": 44746
                 }
               ]
             },
@@ -9224,13 +9228,14 @@
                   "Link": "144.2026.11.YL2IV"
                 },
                 {
-                  "Score": 0
+                  "Score": 2189,
+                  "Link": "144.2026.12.YL2IV"
                 },
                 {
-                  "Score": 33192
+                  "Score": 35381
                 },
                 {
-                  "Score": 33192
+                  "Score": 35381
                 }
               ]
             },
@@ -9279,13 +9284,63 @@
                   "Link": "144.2026.11.YL3ND"
                 },
                 {
+                  "Score": 4109,
+                  "Link": "144.2026.12.YL3ND"
+                },
+                {
+                  "Score": 28093
+                },
+                {
+                  "Score": 28093
+                }
+              ]
+            },
+            {
+              "OperatorName": "YL3RK",
+              "Scores": [
+                {
                   "Score": 0
                 },
                 {
-                  "Score": 23984
+                  "Score": 5577,
+                  "Link": "144.2026.2.YL3RK"
                 },
                 {
-                  "Score": 23984
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 13366,
+                  "Link": "144.2026.12.YL3RK"
+                },
+                {
+                  "Score": 18943
+                },
+                {
+                  "Score": 18943
                 }
               ]
             },
@@ -9338,6 +9393,55 @@
                 },
                 {
                   "Score": 12907
+                }
+              ]
+            },
+            {
+              "OperatorName": "YL3AUL",
+              "Scores": [
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 2424,
+                  "Link": "144.2026.11.YL3AUL"
+                },
+                {
+                  "Score": 7753,
+                  "Link": "144.2026.12.YL3AUL"
+                },
+                {
+                  "Score": 10177
+                },
+                {
+                  "Score": 10177
                 }
               ]
             },
@@ -9442,54 +9546,6 @@
               ]
             },
             {
-              "OperatorName": "YL3RK",
-              "Scores": [
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 5577,
-                  "Link": "144.2026.2.YL3RK"
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 5577
-                },
-                {
-                  "Score": 5577
-                }
-              ]
-            },
-            {
               "OperatorName": "YL3ATH",
               "Scores": [
                 {
@@ -9535,54 +9591,6 @@
                 },
                 {
                   "Score": 3831
-                }
-              ]
-            },
-            {
-              "OperatorName": "YL3AUL",
-              "Scores": [
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 2424,
-                  "Link": "144.2026.11.YL3AUL"
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 2424
-                },
-                {
-                  "Score": 2424
                 }
               ]
             },
@@ -9636,6 +9644,55 @@
               ]
             },
             {
+              "OperatorName": "YL3GY",
+              "Scores": [
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 1121,
+                  "Link": "144.2026.7.YL3GY"
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 551,
+                  "Link": "144.2026.12.YL3GY"
+                },
+                {
+                  "Score": 1672
+                },
+                {
+                  "Score": 1672
+                }
+              ]
+            },
+            {
               "OperatorName": "YL3NB",
               "Scores": [
                 {
@@ -9680,54 +9737,6 @@
                 },
                 {
                   "Score": 1136
-                }
-              ]
-            },
-            {
-              "OperatorName": "YL3GY",
-              "Scores": [
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 1121,
-                  "Link": "144.2026.7.YL3GY"
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 1121
-                },
-                {
-                  "Score": 1121
                 }
               ]
             },
@@ -9973,13 +9982,14 @@
                   "Link": "144.2026.11.LY2VO"
                 },
                 {
-                  "Score": 0
+                  "Score": 24935,
+                  "Link": "144.2026.12.LY2VO"
                 },
                 {
-                  "Score": 141410
+                  "Score": 166345
                 },
                 {
-                  "Score": 141410
+                  "Score": 166345
                 }
               ]
             },
