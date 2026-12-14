@@ -10092,13 +10092,14 @@
                   "Score": 0
                 },
                 {
-                  "Score": 0
+                  "Score": 19288,
+                  "Link": "432.2026.12.YL2AO"
                 },
                 {
                   "Score": 274669
                 },
                 {
-                  "Score": 274669
+                  "Score": 293957
                 }
               ]
             },
@@ -10148,13 +10149,14 @@
                   "Link": "432.2026.11.YL2AJ"
                 },
                 {
-                  "Score": 0
+                  "Score": 21020,
+                  "Link": "432.2026.12.YL2AJ"
                 },
                 {
-                  "Score": 190061
+                  "Score": 195575
                 },
                 {
-                  "Score": 190061
+                  "Score": 211081
                 }
               ]
             },
@@ -10260,13 +10262,14 @@
                   "Link": "432.2026.11.YL3ES"
                 },
                 {
-                  "Score": 0
+                  "Score": 6291,
+                  "Link": "432.2026.12.YL3ES"
                 },
                 {
-                  "Score": 81081
+                  "Score": 81492
                 },
                 {
-                  "Score": 91463
+                  "Score": 97754
                 }
               ]
             },
@@ -10317,13 +10320,14 @@
                   "Link": "432.2026.11.YL2QG"
                 },
                 {
-                  "Score": 0
+                  "Score": 4102,
+                  "Link": "432.2026.12.YL2QG"
                 },
                 {
-                  "Score": 70503
+                  "Score": 73327
                 },
                 {
-                  "Score": 71068
+                  "Score": 75170
                 }
               ]
             },
@@ -10371,13 +10375,14 @@
                   "Score": 0
                 },
                 {
-                  "Score": 0
+                  "Score": 4394,
+                  "Link": "432.2026.12.YL3NJ"
                 },
                 {
-                  "Score": 45320
+                  "Score": 49714
                 },
                 {
-                  "Score": 45320
+                  "Score": 49714
                 }
               ]
             },
@@ -10428,13 +10433,14 @@
                   "Link": "432.2026.11.YL3NT"
                 },
                 {
-                  "Score": 0
+                  "Score": 3046,
+                  "Link": "432.2026.12.YL3NT"
                 },
                 {
                   "Score": 45138
                 },
                 {
-                  "Score": 47429
+                  "Score": 50475
                 }
               ]
             },
@@ -10592,6 +10598,104 @@
               ]
             },
             {
+              "OperatorName": "YL3AUL",
+              "Scores": [
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 1750,
+                  "Link": "432.2026.11.YL3AUL"
+                },
+                {
+                  "Score": 1850,
+                  "Link": "432.2026.12.YL3AUL"
+                },
+                {
+                  "Score": 3600
+                },
+                {
+                  "Score": 3600
+                }
+              ]
+            },
+            {
+              "OperatorName": "YL3TH",
+              "Scores": [
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 0
+                },
+                {
+                  "Score": 1631,
+                  "Link": "432.2026.11.YL3TH"
+                },
+                {
+                  "Score": 1105,
+                  "Link": "432.2026.12.YL3TH"
+                },
+                {
+                  "Score": 2736
+                },
+                {
+                  "Score": 2736
+                }
+              ]
+            },
+            {
               "OperatorName": "YL3NB",
               "Scores": [
                 {
@@ -10637,102 +10741,6 @@
                 },
                 {
                   "Score": 1793
-                }
-              ]
-            },
-            {
-              "OperatorName": "YL3AUL",
-              "Scores": [
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 1750,
-                  "Link": "432.2026.11.YL3AUL"
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 1750
-                },
-                {
-                  "Score": 1750
-                }
-              ]
-            },
-            {
-              "OperatorName": "YL3TH",
-              "Scores": [
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 1631,
-                  "Link": "432.2026.11.YL3TH"
-                },
-                {
-                  "Score": 0
-                },
-                {
-                  "Score": 1631
-                },
-                {
-                  "Score": 1631
                 }
               ]
             },
@@ -11029,13 +11037,14 @@
                   "Link": "432.2026.11.LY2VO"
                 },
                 {
-                  "Score": 0
+                  "Score": 21650,
+                  "Link": "432.2026.12.LY2VO"
                 },
                 {
-                  "Score": 140448
+                  "Score": 162098
                 },
                 {
-                  "Score": 140448
+                  "Score": 162098
                 }
               ]
             },

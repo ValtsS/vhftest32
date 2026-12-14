@@ -2,3 +2,7 @@
   Online EDI Generator ver 1.5, http://ok2kjt.net/edi
 [144 MHz] YL3ES:
    
+[432 MHz] YL3AUL:
+  Online EDI Generator ver 1.5, http://ok2kjt.net/edi
+[432 MHz] YL3ES:
+  432 Decembris LAST test 2026
