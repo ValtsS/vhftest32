@@ -7,7 +7,35 @@ R E Z U L T Â T I
 DIAPAZONS 50 MHz
 ================
 LATVIJAS STACIJAS
-YL QSO ðajâ diapazons nav reìistrçts
+         Callsign    WWLoc   QSOs WWLocs ODX    Pnts
+     1.  YL2AO       KO16DK   27   23   1718   37542
+     2.  YL3ND       KO17JM   16   13    595   11867
+     3.  YL2QG       KO06QR    5    5    478    3831
+ 
+ 
+Logs zaudçjums, bet QSO kredîtâ: 9A2DI, DK8NE, DL3AT, DL4KUG, DL5EBS, ES2JL, ES2MA, ES2Z, EU1KY, G3YDY, G4CLA, G4HGT/P, G8SEI, GM4JTJ, IW5BHU, IZ0DHC, IZ5YKY, OG5O, OH2MDN, OH3FM, OH4GGW, OH9COG, ON4FI, OZ1ADL, OZ1JVX, PE2JMR, SK150LM, SM0KAK, SM1FMT, SM4OXX, SM4UEF, SM5CUI, SM5EPO, SM5PAO, SM7FJE, SM7KOJ.
+ 
+ODX TOP-10:
+   YL2AO        KO16DK  -  IZ0DHC       JN62BK      1718 km
+   YL2AO        KO16DK  -  IZ5YKY       JN53IS      1628 km
+   YL2AO        KO16DK  -  IW5BHU       JN54BC      1617 km
+   YL2AO        KO16DK  -  G8SEI        IO92FO      1588 km
+   YL2AO        KO16DK  -  G4CLA        IO92JL      1573 km
+   YL2AO        KO16DK  -  G4HGT/P      IO94CB      1541 km
+   YL2AO        KO16DK  -  GM4JTJ       IO86RP      1515 km
+   YL2AO        KO16DK  -  G3YDY        JO01FQ      1512 km
+   YL2AO        KO16DK  -  ON4FI        JO20KV      1298 km
+   YL2AO        KO16DK  -  9A2DI        JN95IN      1235 km
+ 
+Notikumi pçc 12 mçneðiem: 
+     1. YL2AO    457706 pnts
+     2. YL3ND    231352 pnts
+     3. YL2QG    165359 pnts
+     4. YL3ES    127763 pnts
+     5. YL2AJ     43568 pnts
+     6. YL3RK     11398 pnts
+     7. YL2IV      2697 pnts
+ 
        
 ================
 DIAPAZONS 70 MHz
@@ -48,15 +76,16 @@ ODX TOP-10:
    YL2AJ        KO16OX  -  SM4TYA       JP71FB       676 km
  
 Notikumi pçc 12 mçneðiem: 
-     1. YL2AJ    312434 pnts
-     2. YL2QG    211934 pnts
-     3. YL3ES    189697 pnts
-     4. YL3NT     42537 pnts
-     5. YL2IV     35381 pnts
-     6. YL3ND     28093 pnts
-     7. YL3RK     18943 pnts
-     8. YL3AUL    10177 pnts
-     9. YL3GY      1672 pnts
+     1. YL2AO    443686 pnts
+     2. YL2AJ    312434 pnts
+     3. YL2QG    211934 pnts
+     4. YL3ES    189697 pnts
+     5. YL3NT     42537 pnts
+     6. YL2IV     35381 pnts
+     7. YL3ND     28093 pnts
+     8. YL3RK     18943 pnts
+     9. YL3AUL    10177 pnts
+    10. YL3GY      1672 pnts
  
        
 =================
@@ -132,4 +161,4 @@ OPEN CLASS
 NO QSO THIS BAND
        
 ========================================================================
-07.12.2026                               VHFTest v3.2.190  LY2CG © 2016 
+14.12.2026                               VHFTest v3.2.190  LY2CG © 2016 
